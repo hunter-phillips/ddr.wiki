@@ -36,6 +36,8 @@ This is where you would provide an overview of the file structure for the data. 
 # Sample Code
 This section can include code to read the file from its file or database location.
 
+You could even include a [link](https://github.com/hunter-phillips/ddr/blob/main/domain1/doc3.py) to code in the repository.
+
 ## Pandas
 ```python
 import pandas as pd
