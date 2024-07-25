@@ -4,7 +4,7 @@ Here is where you would provide background information on your domain. This coul
 - Information
 - Information
 
-You could include links to the documents that you have stored in the code repository or embed certain sections of them.
+You could include [links](https://github.com/hunter-phillips/ddr/blob/main/domain1/dir1/dir_doc1.pdf) to the documents that you have stored in the code repository or embed certain sections of them.
 
 ## Workflow
 This section could explain how the data gets to its storage location.
